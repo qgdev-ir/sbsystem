@@ -1,5 +1,5 @@
 export LD_LIBRARY_PATH := $(BUILD_DIR)
-GCC_FLAGS := -O1 -fPIC -L$(BUILD_DIR) -I.
+GCC_FLAGS += -O1 -fPIC -L$(BUILD_DIR) -I.
 
 include $(filter-out make/%,$(wildcard */build.mak))
 
